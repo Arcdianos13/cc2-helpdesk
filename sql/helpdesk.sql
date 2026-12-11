@@ -1,0 +1,2 @@
+CREATE TABLE tickets (id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY, title VARCHAR(150) NOT NULL, description TEXT NOT NULL, status VARCHAR(20) NOT NULL DEFAULT 'open', priority TINYINT NOT NULL DEFAULT 2, email VARCHAR(254) NOT NULL, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+INSERT INTO tickets (title,description,status,priority,email) VALUES ('Écran noir','Poste en salle 2','open',1,'alex@example.test'),('Compte activé','Accès vérifié','closed',2,'sam@example.test');
